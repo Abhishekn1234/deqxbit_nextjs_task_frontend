@@ -1,0 +1,1 @@
+export type RSVPStatus = "GOING" | "NOT_GOING" | "MAYBE";
